@@ -1,4 +1,10 @@
 # Welcome to the time-table-generator(IIT Mandi) wiki!
+This project is created by IIT Mandi students<br>
+This repository contains the Time-Table Generator for the students of the institute of various different branches. Everyone can access their branch's generator from the index page.
+<br><br>
+We would like to thank the Programming Club, IIT Mandi for giving us an opportunity to work on this project.
+<br>
+Some snapshots.
 ![Start Page](https://s4.postimg.org/jzo6821a5/image.png)
 ![Select Batch](https://s4.postimg.org/n92leipdp/image.png)
 ![First Year](https://s4.postimg.org/lijkd17ul/image.png)
